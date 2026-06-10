@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável - Equilíbrio & Produção</title>
+    <!-- Tailwind CSS para um design moderno, rápido e responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        agro: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                        },
+                        terra: {
+                            100: '#fdf8f2',
+                            800: '#451a03',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Estilos adicionais e transições suaves */
+        .card-shadow {
+            box-shadow: 0 10px 30px -15px rgba(20, 83, 45, 0.15);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #14532d 0%, #064e3b 100%);
+        }
+        /* Custom scrollbar para combinar com o tema verde */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f0fdf4;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #16a34a;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #15803d;
+        }
+    </style>
+</head>
+<body class="bg-terra-100 text-slate-800 font-sans antialiased">
+
+    <!-- Header / Navegação -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-agro-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <!-- Ícone de Folha / Planta em SVG -->
+                <div class="p-2 bg-agro-100 rounded-lg text-agro-700">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4z" />
+                    </svg>
+                </div>
+                <div>
+                    <span class="font-bold text-xl text-agro-900 tracking-tight block leading-none">PROJETO AGRINHO</span>
+                    <span class="text-xs text-agro-600 font-medium tracking-wider uppercase">Futuro Sustentável</span>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex space-x-8">
+                <a href="#inicio" class="text-slate-600 hover:text-agro-700 font-medium transition duration-150">Início</a>
+                <a href="#equilibrio" class="text-slate-600 hover:text-agro-700 font-medium transition duration-150">O Equilíbrio</a>
+                <a href="#dados" class="text-slate-600 hover:text-agro-700 font-medium transition duration-150">Dados Reais</a>
+                <a href="#tecnologias" class="text-slate-600 hover:text-agro-700 font-medium transition duration-150">Tecnologias</a>
+                <a href="#orgaos" class="text-slate-600 hover:text-agro-700 font-medium transition duration-150">Legislação & Ciência</a>
+            </nav>
+
+            <div class="flex items-center">
+                <a href="#conscientizacao" class="bg-agro-700 hover:bg-agro-800 text-white px-5 py-2.5 rounded-full font-semibold shadow-md shadow-agro-700/20 transition-all duration-200 text-sm">
+                    Como Ajudar?
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero-gradient text-white relative overflow-hidden py-24 lg:py-32">
+            <!-- Padrões circulares decorativos em SVG para simular ondas de energia natural -->
+            <div class="absolute inset-0 opacity-10">
+                <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"/>
+                        </pattern>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#grid)" />
+                </svg>
+            </div>
+            
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <div class="inline-flex items-center space-x-2 bg-agro-800/60 border border-agro-700/50 rounded-full px-4 py-1.5 mb-6">
+                            <span class="w-2 h-2 rounded-full bg-lime-400 animate-pulse"></span>
+                            <span class="text-xs font-semibold tracking-wider uppercase text-lime-300">Tema Agrinho 2026</span>
+                        </div>
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight mb-6">
+                            Agro Forte, <br class="hidden sm:inline" />
+                            <span class="text-lime-300">Futuro Sustentável</span>
+                        </h1>
+                        <p class="text-lg text-agro-100 max-w-xl mb-8 leading-relaxed">
+                            É possível alimentar o mundo e proteger a nossa casa comum. Conheça as estratégias científicas e ambientais que provam que a produção de alta escala e a preservação florestal andam lado a lado.
+                        </p>
+                        <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                            <a href="#tecnologias" class="bg-lime-400 hover:bg-lime-500 text-agro-900 px-8 py-4 rounded-xl font-bold text-center transition-all duration-150 shadow-lg shadow-lime-400/20">
+                                Explorar Tecnologias
+                            </a>
+                            <a href="#dados" class="bg-agro-800/40 hover:bg-agro-800/60 border border-agro-600 text-white px-8 py-4 rounded-xl font-bold text-center transition-all duration-150">
+                                Ver Dados Oficiais
+                            </a>
+                        </div>
+                    </div>
+                    <div class="relative lg:ml-4">
+                        <!-- Representação visual do equilíbrio em CSS/SVG -->
+                        <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/10 card-shadow">
+                            <div class="flex justify-between items-center mb-6">
+                                <span class="text-xs font-semibold tracking-wider uppercase text-lime-300">Aliança de Equilíbrio</span>
+                                <span class="bg-agro-800 text-agro-200 text-xs font-bold px-3 py-1 rounded-full border border-agro-700">Brasil</span>
+                            </div>
+                            <div class="space-y-6">
+                                <div class="bg-agro-950/40 p-4 rounded-2xl flex items-center space-x-4">
+                                    <div class="p-3 bg-lime-500/20 text-lime-300 rounded-xl">
+                                        <!-- Ícone trator/produção -->
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-white text-base">Produção Altamente Eficiente</h4>
+                                        <p class="text-xs text-agro-200">Mais grãos e alimentos por metro quadrado sem expansão ilegal.</p>
+                                    </div>
+                                </div>
+                                <div class="bg-agro-950/40 p-4 rounded-2xl flex items-center space-x-4">
+                                    <div class="p-3 bg-emerald-500/20 text-emerald-300 rounded-xl">
+                                        <!-- Ícone árvore/ecossistema -->
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-white text-base">Preservação Ambiental Rigorosa</h4>
+                                        <p class="text-xs text-agro-200">Manutenção de matas ciliares, reservas legais e biodiversidade intacta.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mt-8 pt-6 border-t border-white/10 text-center">
+                                <span class="text-sm text-agro-100 font-medium">Equilíbrio perfeito sustentado por Ciência e Tecnologia.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- O Desafio do Equilíbrio -->
+        <section id="equilibrio" class="py-20 lg:py-28 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-sm font-bold tracking-wider text-agro-600 uppercase">O Grande Propósito</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">
+                        Como alcançar a máxima produção protegendo a natureza?
+                    </h2>
+                    <p class="text-lg text-slate-600 mt-4">
+                        O avanço científico promovido pela <strong>EMBRAPA</strong> e as diretrizes sustentáveis fiscalizadas pelo <strong>IBAMA</strong> provam que a tecnologia no campo elimina a necessidade de degradar novas áreas.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div class="bg-terra-100 p-8 rounded-2xl border border-agro-100 hover:border-agro-300 card-shadow transition duration-200 group">
+                        <div class="p-3 bg-white text-agro-600 rounded-xl inline-block shadow-sm group-hover:bg-agro-600 group-hover:text-white transition duration-200">
+                            <!-- Solo e Plantio -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Conservação dos Solos</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            O solo é um organismo vivo. Através do plantio direto e da rotação de culturas, evitamos a erosão e mantemos os nutrientes da terra ativos por gerações, sem precisar expandir para novas áreas de floresta nativa.
+                        </p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-terra-100 p-8 rounded-2xl border border-agro-100 hover:border-agro-300 card-shadow transition duration-200 group">
+                        <div class="p-3 bg-white text-agro-600 rounded-xl inline-block shadow-sm group-hover:bg-agro-600 group-hover:text-white transition duration-200">
+                            <!-- Água -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Gestão de Recursos Hídricos</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            A água é o bem mais precioso do campo. Sistemas de irrigação inteligente e monitoramento em tempo real reduzem o desperdício, captando apenas o necessário e devolvendo água limpa aos mananciais protegidos.
+                        </p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-terra-100 p-8 rounded-2xl border border-agro-100 hover:border-agro-300 card-shadow transition duration-200 group">
+                        <div class="p-3 bg-white text-agro-600 rounded-xl inline-block shadow-sm group-hover:bg-agro-600 group-hover:text-white transition duration-200">
+                            <!-- Florestas -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Biodiversidade Ativa</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Cuidar de insetos polinizadores, manter as florestas nativas interligadas e combater o desmatamento ilegal é crucial. Sem biodiversidade não há chuva estável, sem chuva não há agronegócio viável.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Infográfico de Dados Oficiais -->
+        <section id="dados" class="py-20 bg-agro-50 border-t border-b border-agro-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <span class="text-sm font-bold tracking-wider text-agro-700 uppercase">A Força dos Números</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-6">
+                            O Uso do Solo Brasileiro em Perspectiva Científica
+                        </h2>
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            Segundo os relatórios oficiais mapeados pela <strong>EMBRAPA</strong> através de satélites de alta precisão, o Brasil possui um modelo exemplar de ocupação territorial que une grande produtividade de alimentos à conservação.
+                        </p>
+                        <p class="text-slate-600 mb-8 leading-relaxed">
+                            Enquanto grande parte dos países desenvolvidos já eliminou suas florestas nativas para dar espaço à agricultura, o Brasil protege legalmente mais da metade de seu território.
+                        </p>
+                        
+                        <!-- Mini tabela de dados rápidos -->
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between border-b border-agro-100 pb-2">
+                                <span class="font-semibold text-slate-700">Lavouras e Florestas Cultivadas</span>
+                                <span class="font-bold text-agro-700">Apenas 9% do território</span>
+                            </div>
+                            <div class="flex items-center justify-between border-b border-agro-100 pb-2">
+                                <span class="font-semibold text-slate-700">Pastagens Plantadas e Nativas</span>
+                                <span class="font-bold text-agro-700">21% do território</span>
+                            </div>
+                            <div class="flex items-center justify-between pb-2">
+                                <span class="font-semibold text-slate-700">Áreas de Preservação e Vegetação Nativa</span>
+                                <span class="font-bold text-emerald-700">Aproximadamente 66%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Representação visual em Gráfico de Barras CSS -->
+                    <div class="bg-white p-8 rounded-3xl card-shadow border border-agro-100">
+                        <h3 class="text-lg font-bold text-slate-900 mb-6">Mapeamento de Terras do Brasil</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- Barra 1: Vegetação Nativa/Preservada -->
+                            <div>
+                                <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                                    <span>Preservação e Áreas Protegidas</span>
+                                    <span>66%</span>
+                                </div>
+                                <div class="w-full bg-slate-100 rounded-full h-4">
+                                    <div class="bg-emerald-600 h-4 rounded-full" style="width: 66%"></div>
+                                </div>
+                            </div>
+
+                            <!-- Barra 2: Pastagens -->
+                            <div>
+                                <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                                    <span>Pecuária (Pastagens)</span>
+                                    <span>21%</span>
+                                </div>
+                                <div class="w-full bg-slate-100 rounded-full h-4">
+                                    <div class="bg-lime-500 h-4 rounded-full" style="width: 21%"></div>
+                                </div>
+                            </div>
+
+                            <!-- Barra 3: Lavouras -->
+                            <div>
+                                <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                                    <span>Agricultura (Lavouras)</span>
+                                    <span>9%</span>
+                                </div>
+                                <div class="w-full bg-slate-100 rounded-full h-4">
+                                    <div class="bg-amber-500 h-4 rounded-full" style="width: 9%"></div>
+                                </div>
+                            </div>
+
+                            <!-- Barra 4: Outros usos -->
+                            <div>
+                                <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                                    <span>Cidades e Outros Usos</span>
+                                    <span>4%</span>
+                                </div>
+                                <div class="w-full bg-slate-100 rounded-full h-4">
+                                    <div class="bg-slate-400 h-4 rounded-full" style="width: 4%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 p-4 bg-agro-50 rounded-xl border border-agro-100 text-xs text-slate-500 text-center">
+                            Fonte: Dados consolidados com base nas plataformas de dados da <strong>EMBRAPA Territorial</strong> e monitoramento geoespacial.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tecnologias que unem os dois mundos -->
+        <section id="tecnologias" class="py-20 lg:py-28 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-sm font-bold tracking-wider text-agro-600 uppercase">Inovação e Prática</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">
+                        Como ter um agro forte sem destruir o meio ambiente?
+                    </h2>
+                    <p class="text-lg text-slate-600 mt-4">
+                        A ciência brasileira desenvolveu técnicas inovadoras de manejo sustentável que otimizam a produtividade, protegem os recursos biológicos e garantem a perenidade do campo.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Técnica 1 -->
+                    <div class="bg-terra-100 rounded-2xl p-6 border border-slate-100 card-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 bg-agro-100 text-agro-700 rounded-xl flex items-center justify-center font-bold text-xl mb-6">
+                                01
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-3">ILPF</h3>
+                            <p class="text-slate-600 text-xs leading-relaxed">
+                                <strong>Integração Lavoura-Pecuária-Floresta.</strong> Sistema desenvolvido pela Embrapa que integra diferentes cultivos na mesma área. Otimiza o solo, gera sombra para o gado através das árvores e melhora a absorção de carbono.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-200/60 flex items-center justify-between text-xs font-bold text-agro-700">
+                            <span>Sustentabilidade</span>
+                            <span>Alta Eficiência</span>
+                        </div>
+                    </div>
+
+                    <!-- Técnica 2 -->
+                    <div class="bg-terra-100 rounded-2xl p-6 border border-slate-100 card-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 bg-agro-100 text-agro-700 rounded-xl flex items-center justify-center font-bold text-xl mb-6">
+                                02
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-3">Sistema de Plantio Direto</h3>
+                            <p class="text-slate-600 text-xs leading-relaxed">
+                                Plantar diretamente sob os resíduos da colheita anterior sem arar a terra. Esse método mantém a palhada sobre o solo, diminuindo drasticamente a evaporação de água e prevenindo a erosão causada pelo vento ou chuva.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-200/60 flex items-center justify-between text-xs font-bold text-agro-700">
+                            <span>Manejo de Solo</span>
+                            <span>Erosão Zero</span>
+                        </div>
+                    </div>
+
+                    <!-- Técnica 3 -->
+                    <div class="bg-terra-100 rounded-2xl p-6 border border-slate-100 card-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 bg-agro-100 text-agro-700 rounded-xl flex items-center justify-center font-bold text-xl mb-6">
+                                03
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-3">Bioinsumos</h3>
+                            <p class="text-slate-600 text-xs leading-relaxed">
+                                Uso de microrganismos naturais, fungos e bactérias benéficas para fertilizar as plantas e combater pragas. Substituem ou reduzem o uso de insumos químicos pesados, preservando os lençóis freáticos.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-200/60 flex items-center justify-between text-xs font-bold text-agro-700">
+                            <span>Biotecnologia</span>
+                            <span>Defesa Natural</span>
+                        </div>
+                    </div>
+
+                    <!-- Técnica 4 -->
+                    <div class="bg-terra-100 rounded-2xl p-6 border border-slate-100 card-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 bg-agro-100 text-agro-700 rounded-xl flex items-center justify-center font-bold text-xl mb-6">
+                                04
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-3">Agricultura de Precisão</h3>
+                            <p class="text-slate-600 text-xs leading-relaxed">
+                                Aplicação de drones, sensores e inteligência meteorológica para monitorar plantações. Permite aplicar fertilizantes e água apenas onde é necessário, evitando excessos e gerando grande economia.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-200/60 flex items-center justify-between text-xs font-bold text-agro-700">
+                            <span>Alta Tecnologia</span>
+                            <span>Desperdício Zero</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- As Instituições: Embrapa e Ibama -->
+        <section id="orgaos" class="py-20 lg:py-28 bg-terra-100 border-t border-agro-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-stretch">
+                    <!-- EMBRAPA Card -->
+                    <div class="bg-white rounded-3xl p-8 lg:p-12 border border-agro-100 card-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="inline-flex items-center space-x-2 bg-blue-50 border border-blue-200 text-blue-700 text-xs font-bold px-3 py-1 rounded-full mb-6">
+                                <span>CIÊNCIA & TECNOLOGIA</span>
+                            </div>
+                            <h3 class="text-2xl lg:text-3xl font-bold text-slate-900 mb-4">EMBRAPA</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                A <strong>Empresa Brasileira de Pesquisa Agropecuária</strong> é o coração tecnológico da nossa agricultura. Seus pesquisadores desenvolvem sementes adaptadas, defensivos biológicos e técnicas de cultivo sustentável que permitem produzir mais em menos espaço, resguardando os biomas nativos de novas intervenções.
+                            </p>
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-start space-x-3 text-slate-600 text-sm">
+                                    <svg class="h-5 w-5 text-agro-600 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Desenvolvimento de sistemas de fixação biológica de nitrogênio.</span>
+                                </li>
+                                <li class="flex items-start space-x-3 text-slate-600 text-sm">
+                                    <svg class="h-5 w-5 text-agro-600 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Mapeamento genético e resiliência a secas extremas.</span>
+                                </li>
+                                <li class="flex items-start space-x-3 text-slate-600 text-sm">
+                                    <svg class="h-5 w-5 text-agro-600 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Foco integral no aumento de produtividade por hectare.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="pt-6 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400 font-semibold">
+                            <span>Saber para Preservar</span>
+                            <span>@embrapa</span>
+                        </div>
+                    </div>
+
+                    <!-- IBAMA Card -->
+                    <div class="bg-white rounded-3xl p-8 lg:p-12 border border-agro-100 card-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="inline-flex items-center space-x-2 bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold px-3 py-1 rounded-full mb-6">
+                                <span>PRESERVAÇÃO & FISCALIZAÇÃO</span>
+                            </div>
+                            <h3 class="text-2xl lg:text-3xl font-bold text-slate-900 mb-4">IBAMA</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                O <strong>Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis</strong> atua na linha de frente garantindo que as leis de preservação sejam rigorosamente cumpridas. A sua presença é indispensável para fiscalizar o Código Florestal Brasileiro, evitar desmatamentos não licenciados e gerir com segurança nossos recursos de biodiversidade.
+                            </p>
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-start space-x-3 text-slate-600 text-sm">
+                                    <svg class="h-5 w-5 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Monitoramento por satélite de desmatamento ilegal em tempo real.</span>
+                                </li>
+                                <li class="flex items-start space-x-3 text-slate-600 text-sm">
+                                    <svg class="h-5 w-5 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Proteção de nascentes, bacias hidrográficas e ecossistemas.</span>
+                                </li>
+                                <li class="flex items-start space-x-3 text-slate-600 text-sm">
+                                    <svg class="h-5 w-5 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Incentivo a práticas sustentáveis e manejo florestal comunitário.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="pt-6 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400 font-semibold">
+                            <span>Garantia de Futuro</span>
+                            <span>@ibama</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conscientização e Chamado para Ação -->
+        <section id="conscientizacao" class="py-20 lg:py-28 bg-white overflow-hidden relative">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+                <span class="text-sm font-bold tracking-wider text-agro-700 uppercase">Seu Papel no Ecossistema</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-6">
+                    A Força da Sociedade no Equilíbrio
+                </h2>
+                <p class="text-lg text-slate-600 mb-12 max-w-2xl mx-auto">
+                    A conscientização ambiental começa com pequenas ações diárias e escolhas conscientes de consumo. Todos nós fazemos parte dessa cadeia de sustentabilidade.
+                </p>
+
+                <!-- Cards de Ações Populares -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left mb-12">
+                    <div class="bg-terra-100 p-6 rounded-2xl border border-agro-100">
+                        <h4 class="font-bold text-slate-900 text-base mb-2">🌿 Valorize Produtos Locais</h4>
+                        <p class="text-slate-600 text-xs">
+                            Comprar alimentos cultivados perto da sua região reduz os custos de transporte de CO₂, fomenta a agricultura familiar sustentável e mantém o ciclo financeiro ético ativo.
+                        </p>
+                    </div>
+
+                    <div class="bg-terra-100 p-6 rounded-2xl border border-agro-100">
+                        <h4 class="font-bold text-slate-900 text-base mb-2">💧 Combata o Desperdício</h4>
+                        <p class="text-slate-600 text-xs">
+                            Estima-se que mais de 30% dos alimentos do mundo sejam desperdiçados antes de chegar ao prato. Reduzir esse índice diminui a pressão sobre o campo, economizando solo e água.
+                        </p>
+                    </div>
+
+                    <div class="bg-terra-100 p-6 rounded-2xl border border-agro-100">
+                        <h4 class="font-bold text-slate-900 text-base mb-2">🔄 Exija Práticas Transparentes</h4>
+                        <p class="text-slate-600 text-xs">
+                            Fomente marcas e produtores que exibem selos de sustentabilidade, rastreabilidade e responsabilidade com o desmatamento zero.
+                        </p>
+                    </div>
+
+                    <div class="bg-terra-100 p-6 rounded-2xl border border-agro-100">
+                        <h4 class="font-bold text-slate-900 text-base mb-2">📚 Dissemine Informação Real</h4>
+                        <p class="text-slate-600 text-xs">
+                            Combata mitos sobre o campo. Compartilhe fatos da EMBRAPA e dados científicos reais que mostram como tecnologia e meio ambiente colaboram de verdade.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-agro-50 border border-agro-200 p-8 rounded-3xl">
+                    <h3 class="text-xl font-bold text-agro-900 mb-2">Multiplique essa ideia na sua escola ou comunidade!</h3>
+                    <p class="text-sm text-agro-700 mb-6 max-w-xl mx-auto">
+                        O Concurso Agrinho convida estudantes a criarem soluções que conectem a robótica, a tecnologia e o agronegócio de forma inovadora e sustentável.
+                    </p>
+                    <a href="https://aluno.escoladigital.pr.gov.br/robotica/concurso_agrinho" target="_blank" class="inline-flex items-center space-x-2 bg-agro-700 hover:bg-agro-800 text-white font-bold px-6 py-3 rounded-xl shadow-md transition duration-150">
+                        <span>Acessar Portal do Agrinho</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                            <path d="M11 3a1 1 0 100 2h2.586l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z" />
+                            <path d="M5 5a2 2 0 00-2 2v8a2 2 0 002 2h8a2 2 0 002-2v-3a1 1 0 10-2 0v3H5V7h3a1 1 0 000-2H5z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer / Rodapé -->
+    <footer class="bg-agro-900 text-agro-100 py-12 border-t border-agro-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 text-white mb-4">
+                        <span class="font-extrabold text-lg tracking-tight">AGRINHO 2026</span>
+                    </div>
+                    <p class="text-xs text-agro-200 leading-relaxed max-w-sm">
+                        Website educativo focado em democratizar dados de preservação ambiental e eficiência agrícola baseados em registros da Embrapa e Ibama.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white text-sm tracking-wider uppercase mb-4">Referências de Pesquisa</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li>
+                            <a href="https://www.embrapa.br" target="_blank" class="hover:text-lime-300 transition">Embrapa - Agricultura e Sustentabilidade</a>
+                        </li>
+                        <li>
+                            <a href="https://www.gov.br/ibama" target="_blank" class="hover:text-lime-300 transition">IBAMA - Gestão e Políticas Sustentáveis</a>
+                        </li>
+                        <li>
+                            <a href="https://aluno.escoladigital.pr.gov.br/robotica/concurso_agrinho" target="_blank" class="hover:text-lime-300 transition">Concurso Agrinho Robótica</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white text-sm tracking-wider uppercase mb-4">Desenvolvimento de Equipes</h4>
+                    <p class="text-xs text-agro-200 leading-relaxed">
+                        Este projeto visa disseminar a consciência coletiva sobre o equilíbrio que define o nosso futuro. Junte-se ao agro forte e sustentável!
+                    </p>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-agro-800 text-center text-xs text-agro-300 flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
+                <p>&copy; 2026 Concurso Agrinho. Produção do Futuro, Preservação do Presente.</p>
+                <div class="flex space-x-4">
+                    <span class="bg-agro-800 px-3 py-1 rounded text-[10px] text-lime-400 font-bold uppercase tracking-wider">Educação e Robótica</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
